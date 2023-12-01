@@ -26,4 +26,5 @@ Please report any and all bugs!
 * Lumiose style rating
 * Battle Chateau + Maison
 * Overworld weather
-* Skiddo ranch and Rhyhorn racing!
+* Riding Skiddo, Rhyhorn and Mamoswine
+* Improved tilesets
