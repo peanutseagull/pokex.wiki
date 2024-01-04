@@ -18,7 +18,7 @@ Please report any and all bugs!
 * Modernising of game mechanics
 
 ### Project aspirations (v1.0 onwards):
-(will only happen once I figure them out lol)
+(will only happen if/when I figure them out lol)
 * Horde encounters
 * Mega evolution
 * Gender differences for Pyroar and Meowstic
