@@ -2,14 +2,19 @@ Welcome to the pokex wiki!
 
 This is a WIP demake of Pokémon X and Y in the Gen 2 engine.
 The game is currently at version 0.1-alpha (up to the end of Route 4).
-Please report any and all bugs!
 
 ## ROADMAP
-### Alpha (v0.1 - v0.5):
-* Entire region
-* Gyms
-* Elite 4 + Champion
-* Storyline
+### Alpha 
+v0.1: COMPLETE
+* Complete until Route 4
+v0.2: IN PROGRESS
+* Complete until Glittering Cave
+v0.3: PLANNING
+* Complete until Lumiose Gym
+v0.4: PLANNING
+* Complete until Snowbelle Gym
+v0.5: PLANNING
+* Completion of Storyline, Elite Four and Champion
 
 ### Beta (v0.5 - v0.9):
 * Pokedex Entries
