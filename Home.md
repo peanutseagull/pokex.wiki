@@ -7,12 +7,16 @@ The game is currently at version 0.1-alpha (up to the end of Route 4).
 ### Alpha 
 v0.1: COMPLETE
 * Complete until Route 4
+
 v0.2: IN PROGRESS
 * Complete until Glittering Cave
+
 v0.3: PLANNING
 * Complete until Lumiose Gym
+
 v0.4: PLANNING
 * Complete until Snowbelle Gym
+
 v0.5: PLANNING
 * Completion of Storyline, Elite Four and Champion
 
