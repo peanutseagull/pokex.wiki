@@ -15,10 +15,10 @@ v0.3: PLANNING
 * Complete until Lumiose Gym
 
 v0.4: PLANNING
-* Complete until Snowbelle Gym
+* Completion of Team Flare Storyline
 
 v0.5: PLANNING
-* Completion of Storyline, Elite Four and Champion
+* Completion until Elite Four and Champion
 
 ### Beta (v0.5 - v0.9):
 * Pokedex Entries
