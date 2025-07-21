@@ -8,10 +8,10 @@ The game is currently at version 0.1-alpha (up to the end of Route 4).
 v0.1: COMPLETE
 * Complete until Route 4
 
-v0.2: IN PROGRESS
+v0.2: COMPLETE
 * Complete until Glittering Cave
 
-v0.3: PLANNING
+v0.3: IN PROGRESS
 * Complete until Shalour Gym
 
 v0.4: PLANNING
@@ -42,5 +42,5 @@ v0.7: PLANNING
 * Lumiose style rating
 * Battle Chateau + Maison
 * Overworld weather
-* Riding Skiddo, Rhyhorn and Mamoswine
+* Riding Skiddo and Mamoswine
 * Improved tilesets
