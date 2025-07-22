@@ -28,7 +28,6 @@ v0.7: PLANNING
 
 ### Beta (v0.8 - v0.9):
 * Post-game Looker quests
-* Pokedex Entries
 * Moves
 * Items
 * Modernising of game mechanics
