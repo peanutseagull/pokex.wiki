@@ -1,7 +1,7 @@
 Welcome to the pokex wiki!
 
 This is a WIP demake of Pokémon X and Y in the Gen 2 engine.
-The game is currently at version 0.1-alpha (up to the end of Route 4).
+The game is currently at version 0.2-alpha (up to the end of the Glittering Cave questline).
 
 ## ROADMAP
 ### Alpha (v0.1 - v0.7):
