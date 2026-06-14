@@ -31,6 +31,7 @@ v0.7: PLANNING
 * Moves
 * Items
 * Modernising of game mechanics
+* 16-bit expansion?
 
 ### Project aspirations (v1.0 onwards):
 (will only happen if/when I figure them out lol)
@@ -41,5 +42,4 @@ v0.7: PLANNING
 * Lumiose style rating
 * Battle Chateau + Maison
 * Overworld weather
-* Riding Skiddo and Mamoswine
 * Improved tilesets
